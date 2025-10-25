@@ -1,0 +1,347 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+
+body{
+
+	font-family: Tahoma;
+	overflow-x: hidden;
+    color: #222;
+}
+
+header{
+	outline: 1px solid #F1F1F1;
+	width: 100%;
+	height: 100%;
+	background-color: white;
+/*nav*/
+}
+
+.trasport{
+	margin-right: 300px;
+	font-size: 10px;
+	
+}
+
+
+
+.nav{
+	display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    margin-right: 100px;
+    margin-top: 5px;
+    margin-left: 50px;
+    height: 50px;
+    text-decoration: none;
+
+}
+
+.nav img{
+	width: 60px;
+	height: 60px;
+}
+
+
+.nav-pilihan{
+	margin-right: 100px;
+}
+
+/*folder*/
+
+.folder{
+	outline: white;
+	background-color: white;
+	display: flex;
+	justify-content: space-between;
+	height: 800px;
+}
+
+.folder img{
+	width: 100px;
+	height: auto;
+}
+
+.gabungan{
+	display: flex;
+  	flex-direction: column; /* Ubah jadi kolom agar susunan ke bawah */
+	margin-left: 50px;
+  	justify-content: center; /* Tengah secara vertikal */
+ 	margin-top: 1px;
+}
+
+
+.cari h2{
+	margin-bottom: 10px;
+	margin-top: 10px;
+}
+
+.Filter{
+	margin-top: 20px;
+}
+
+.tipe{
+	display: flex;
+	justify-content: space-between;
+}
+
+.Reset{
+	background: white;
+	width: 60px;
+}
+
+.Reset:hover{
+	color: #16A34A;
+}
+
+.konektor{
+	display: flex;
+	text-align: center;
+
+
+}
+
+.konektor p{
+	outline: 1px solid black;
+	text-align: center;
+	width: 150px;
+	height: 20px;
+	margin-left: 15px;
+	margin-top: 10px;
+	border-radius: 5px;
+	margin-bottom: 5px;
+
+}
+
+.konektor p:hover{
+  	transform: scale(1.05);
+  	background: #DCFCE7;
+ 	color: #15803D;
+}
+
+.konektor p:focus{
+ 	
+}
+
+.tesedia{
+	display: flex;
+	margin-top: 5px;
+}
+
+.tesedia p{
+	margin-left: 5px;
+}
+
+.tesedia input:hover{
+	background: blue;
+}
+
+.PLN{
+	outline: 1px solid black;
+	margin-top: 10px;
+	border-radius: 10px;
+	background-color: #F0F0F0;
+}
+
+.Charging{
+	display: flex;
+	justify-content: space-between;
+	font-size: 10px;
+	margin-left: 10px;
+	margin-right: 10px;
+	margin-top: 5px;
+}
+
+.Charging h2{
+	margin-top: 5px;
+}
+
+.park{
+	display: flex;
+	justify-content: space-between;
+	margin-left: 10px;
+	margin-right: 10px;
+	margin-top: 5px;
+	margin-bottom: 15px;
+}
+
+.pln-tesedia{
+	display: flex;
+	margin-left: 10px;
+	margin-right: 10px;
+	margin-top: 5px;
+}
+
+.jeruk{
+	display: flex;
+	margin-left: 10px;
+	margin-right: 10px;
+	margin-top: 5px;
+}
+
+.jeruk p{
+	margin-left: 10px;
+	margin-bottom: 5px;
+}
+
+.jeruk h4{
+	outline: 1px solid #FEF9C3;
+	background-color: #FEF9C3;
+	border-radius: 5px;
+	margin-bottom: 5px;
+	width: 100px;
+	color: #854D0E;
+}
+
+.tol{
+	display: flex;
+	margin-left: 10px;
+	margin-right: 10px;
+	margin-top: 5px;
+}
+
+.tol p{
+	margin-left: 10px;
+	margin-bottom: 5px;
+}
+
+.tol h4{
+	outline: 1px solid #FEE2E2;
+	background-color: #FEE2E2;
+	border-radius: 5px;
+	margin-bottom: 5px;
+	width: 100px;
+	color: #854D0E;
+}
+
+.pln-tesedia p{
+	margin-left: 10px;
+	margin-bottom: 5px;
+}
+
+.pln-tesedia h4{
+	outline: 1px solid #DCFCE7;
+	background-color: #DCFCE7;
+	border-radius: 5px;
+	margin-bottom: 5px;
+	width: 100px;
+	color: #166534;
+}
+
+/*map*/
+
+.map {
+  flex: 1;
+  position: relative; /* supaya elemen di atas map bisa diatur posisinya */
+  margin-left: 100px;
+  z-index: 10;
+}
+
+.map iframe {
+   width: 100%;
+  height: 100%;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  margin-left: 50px;
+  margin-top: 60px;
+}
+/* Kotak Status Charging */
+.status-charging {
+	position: absolute; /* agar mengambang di atas map */
+  top: 100px;
+  right: 100px;
+  background: white;
+  border-radius: 10px;
+ 	box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  padding: 15px 20px;
+  z-index: 10; /* pastikan di atas peta */
+}
+
+.status-charging h3 {
+  margin-top: 0;
+  font-size: 16px;
+  }
+
+.status-charging ul {
+  ist-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+}
+
+.status-charging li {
+	justify-content: space-between;
+  margin: 5px 0;
+}
+
+
+ 
+ .hijau{
+ 	color: green;
+ }
+
+ .kuning{
+ 	color: #CA8A04;
+ }
+
+ .merah{
+ 	color: red;
+ }
+
+
+/*kontak kami*/
+.kontak-kami {
+	margin-top: 100px;
+  width: 100%;
+  padding: 60px 0;
+  background: #0F172A;
+  color: white;
+}
+
+.kontak-kami-hed h2 {
+  margin-left: 30px;
+}
+
+.kontak-kami-hed {
+  margin-left: 0;
+  margin-bottom: 20px;
+ 
+}
+
+.kontak {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+ padding:0 40px;
+ width: 100%;
+  box-sizing: border-box;
+}
+
+.logo-kontak {
+  width: 100px;
+  height: 100px;
+  filter: brightness(0) invert(1);
+}
+
+.eco p,
+.gmail p,
+.layanan p,
+.dukungan p {
+  margin-top: 20px;
+  color: #94A3B8;
+  font-size: 15px;
+}
+
+.footer {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 14px;
+  color: #94A3B8;
+}
